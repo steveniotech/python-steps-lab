@@ -4,7 +4,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const textFiles=['index.html','python-steps.css','brand.css','python-lessons.js','python-core.js','python-runner.js','python-steps.js','cloud-config.js','python-cloud.js','python-account.js'];
+const textFiles=['index.html','python-steps.css','brand.css','design-system/arcadia-course-mode.js','design-system/arcadia-tokens.css','design-system/arcadia-course-theme.css','python-lessons.js','python-core.js','python-runner.js','python-steps.js','cloud-config.js','python-cloud.js','python-account.js'];
 const logo='assets/io-tech-center-logo.png';
 const files=[...textFiles,logo];
 const context=vm.createContext({});vm.runInContext(fs.readFileSync(path.join(root,'cloud-config.js'),'utf8'),context);
