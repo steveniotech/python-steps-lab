@@ -7,6 +7,9 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const base='/python-steps-lab/';
 const beforeBase='/before/python-steps-lab/';
 const files=new Map([
+  ['design-system/arcadia-course-mode.js','text/javascript; charset=utf-8'],
+  ['design-system/arcadia-course-theme.css','text/css; charset=utf-8'],
+  ['design-system/arcadia-tokens.css','text/css; charset=utf-8'],
   ['index.html','text/html; charset=utf-8'],['python-steps.css','text/css; charset=utf-8'],
   ['brand.css','text/css; charset=utf-8'],['assets/io-tech-center-logo.png','image/png'],
   ...['python-lessons.js','python-core.js','python-runner.js','python-steps.js','cloud-config.js','python-cloud.js','python-account.js'].map(name=>[name,'text/javascript; charset=utf-8'])
